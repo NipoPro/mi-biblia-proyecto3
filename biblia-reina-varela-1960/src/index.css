@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=JetBrains+Mono:wght@400;700&display=swap');
+
+@theme {
+  --font-serif: "Lora", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Cinzel", serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-gold-light: #FFE082;
+  --color-gold-dark: #2a2312;
+  --color-dark-bg: #0a0a0a;
+  --color-dark-panel: #121212;
+  --color-dark-sidebar: #0f0f0f;
+  --color-dark-content: #050505;
+  --color-dark-border: #2a2a2a;
+}
+
+/* Custom Scrollbars for the Immersive Look */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a2a2a;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FFE082;
+}
+
+@keyframes input-error-pulse {
+  0%, 100% {
+    border-color: #ef4444;
+    box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.2);
+  }
+  50% {
+    border-color: #b91c1c;
+    box-shadow: 0 0 0 5px rgba(185, 28, 28, 0.15);
+  }
+}
+
+@keyframes input-error-shake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-4px); }
+  40%, 80% { transform: translateX(4px); }
+}
+
+.animate-input-pulse {
+  animation: input-error-pulse 1.5s ease-in-out infinite;
+}
+
+.animate-input-shake {
+  animation: input-error-shake 0.4s ease-in-out 1;
+}
+
